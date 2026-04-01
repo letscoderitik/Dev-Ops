@@ -1,0 +1,5 @@
+Devs                                  |         Ops
+1.write scripts to deploy            ----> 2. Script doesn't work    ---------|
+3. Adjust scripts                   <----- 4. Install dependencies       <----|
+                        5. Deploy application
+                  
